@@ -1,0 +1,15 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "always"
+  },
+  "editor.defaultFormatter": "biomejs.biome",
+  "workbench.editor.labelFormat": "short",
+  "editor.wordWrap": "on",
+  "explorer.compactFolders": false,
+  "code-runner.runInTerminal": true,
+  "code-runner.executorMap": {
+    "typescript": "pnpm tsx"
+  },
+  "workbench.editor.enablePreview": false
+}
